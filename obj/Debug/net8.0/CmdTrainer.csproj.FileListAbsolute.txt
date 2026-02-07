@@ -1,0 +1,14 @@
+/home/maxwell/Projects/Portfolio/CmdTrainer/bin/Debug/net8.0/CmdTrainer
+/home/maxwell/Projects/Portfolio/CmdTrainer/bin/Debug/net8.0/CmdTrainer.deps.json
+/home/maxwell/Projects/Portfolio/CmdTrainer/bin/Debug/net8.0/CmdTrainer.runtimeconfig.json
+/home/maxwell/Projects/Portfolio/CmdTrainer/bin/Debug/net8.0/CmdTrainer.dll
+/home/maxwell/Projects/Portfolio/CmdTrainer/bin/Debug/net8.0/CmdTrainer.pdb
+/home/maxwell/Projects/Portfolio/CmdTrainer/obj/Debug/net8.0/CmdTrainer.GeneratedMSBuildEditorConfig.editorconfig
+/home/maxwell/Projects/Portfolio/CmdTrainer/obj/Debug/net8.0/CmdTrainer.AssemblyInfoInputs.cache
+/home/maxwell/Projects/Portfolio/CmdTrainer/obj/Debug/net8.0/CmdTrainer.AssemblyInfo.cs
+/home/maxwell/Projects/Portfolio/CmdTrainer/obj/Debug/net8.0/CmdTrainer.csproj.CoreCompileInputs.cache
+/home/maxwell/Projects/Portfolio/CmdTrainer/obj/Debug/net8.0/CmdTrainer.dll
+/home/maxwell/Projects/Portfolio/CmdTrainer/obj/Debug/net8.0/refint/CmdTrainer.dll
+/home/maxwell/Projects/Portfolio/CmdTrainer/obj/Debug/net8.0/CmdTrainer.pdb
+/home/maxwell/Projects/Portfolio/CmdTrainer/obj/Debug/net8.0/CmdTrainer.genruntimeconfig.cache
+/home/maxwell/Projects/Portfolio/CmdTrainer/obj/Debug/net8.0/ref/CmdTrainer.dll
