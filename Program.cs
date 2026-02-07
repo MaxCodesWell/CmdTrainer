@@ -11,7 +11,16 @@ var remainingExercises = Shuffle(allExercises, random);
 
 while (true) {
     Console.WriteLine();
-    var exercise = exercises[random.Next(exercises.Count)];
+
+    if (remainingExercises.Count == 0) {
+        Console.WriteLine();
+        Console.WriteLine("— All exercises completed. Restarting deck —");
+
+        remainingExercises = Shuffle(allExercises, random);
+    }
+    var exercise = remainingExercises[0];
+    remainingExercises.RemoveAt(0);
+
     Console.WriteLine($"Task: {exercise.Prompt}");
 
     while (true) { // stay on this exercise{
